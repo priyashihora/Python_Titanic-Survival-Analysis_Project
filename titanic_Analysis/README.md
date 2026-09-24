@@ -83,7 +83,7 @@ The dataset (`titanic.csv`) contains passenger-level records including demograph
 ## 🏗️ Project Structure
 
 ```
-📦 q3-titanic/
+📦 titanic_Analysis/
 │
 ├── 📄 titanic-1.ipynb       ← Main Jupyter Notebook (analysis)
 │
